@@ -4,9 +4,9 @@
 
 soong_namespace {
     imports: [
+        "device/motorola/fogos",
         "hardware/motorola",
         "vendor/motorola/sm6375-common",
-        "vendor/qcom/opensource/display",
     ],
 }
 
